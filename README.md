@@ -1,6 +1,6 @@
 NAME: SCOTT BLESSING YAWSON
 STUDENT ID:22460965
-LINK TO REPOSITORY:
+LINK TO REPOSITORY:https://github.com/scottbless-lab/dcit201-assignment1-java-22460965
 HOW TO RUN: The question can be executed by running the MomoWalletTest,PayrollTest and NotificationTest in each of the folder
 
 QUESTION ONE OUTPUT
